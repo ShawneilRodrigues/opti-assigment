@@ -1,0 +1,37 @@
+# Environment variables — NEVER commit real keys
+.env
+
+# LanceDB vector store (large binary files, rebuilt via setup_knowledge.py)
+tmp/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Evaluation output (generated, not source)
+evaluation_results*.json

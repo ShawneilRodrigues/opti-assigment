@@ -1,0 +1,20 @@
+# Core agent framework
+agno
+
+# LLM provider (OpenRouter)
+openai
+httpx
+
+# Vector database + hybrid search
+lancedb
+tantivy
+
+# Sentence transformer embedder for local embeddings (no API key needed)
+sentence-transformers
+
+# Order API stub
+fastapi
+uvicorn
+
+# Environment variable management
+python-dotenv
